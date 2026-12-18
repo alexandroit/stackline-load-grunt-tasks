@@ -1,6 +1,6 @@
 {
   "name": "@stackline/load-grunt-tasks",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Load multiple grunt tasks using globbing patterns",
   "license": "MIT",
   "repository": {
@@ -67,5 +67,9 @@
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org"
+  },
+  "overrides": {
+    "css-what@>=6.0.0 <7.0.0": "8.1.0",
+    "glob@>=7.0.0 <8.0.0": "14.0.9"
   }
 }
